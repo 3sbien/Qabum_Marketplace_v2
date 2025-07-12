@@ -1,0 +1,1 @@
+// UI component for displaying a business

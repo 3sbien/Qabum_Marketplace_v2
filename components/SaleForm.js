@@ -1,0 +1,1 @@
+// UI component for recording a sale
